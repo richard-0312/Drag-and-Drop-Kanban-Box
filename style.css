@@ -1,0 +1,175 @@
+body{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family:  sans-serif;
+
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+::-webkit-scrollbar {
+    display: none;
+}
+
+#board{
+    width: 100%;
+    height: 100vh;
+    overflow: scroll;
+
+    background-image: url("dark-background-abstract-background-network-3d-background-7680x4320-8324.png");
+    background-size: cover;
+    background-position: center;
+}
+
+
+#my-form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50vh;
+    width: none;
+    flex-direction: column;
+    gap: 5px;
+    color: white;
+}
+
+#input{
+    height: auto;
+    width: 50%;
+    font-size: 2.75rem;
+     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    border: black;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: rgba(16, 13, 13, 0.699);
+    color: #BB86FC;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+
+}
+
+#input::placeholder{
+    color: #dd94f5;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    opacity: 0.7;
+    text-align: center;
+    text-overflow: clip;
+
+}
+#input:hover{
+    background-color: rgba(27, 24, 24, 0.54);
+    color:#BB86FC;
+    transition: ease 0.3s;
+}
+
+#submit{
+    font-size: 2rem;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 20px;
+    border-radius: 10px;
+    background-color: rgba(16, 15, 14, 0.699);
+    color:#dd94f5 ;
+    opacity: 0.8;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    cursor: pointer;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+#submit:hover{
+    background-color: rgba(27, 24, 24, 0.54);
+    color: #dd94f5;
+    transition: ease 0.3s;
+}
+
+#lane{
+    display: flex;
+    align-items: flex-start;
+    justify-content: start;
+    flex-direction: row;
+
+    gap: 16px;
+
+    padding: 24px 32px;
+
+    overflow: scroll;
+    height: 100%;
+    color: white;
+}
+
+.heading{
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.column{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    font-family: geneva;
+
+    background-color: rgba(16, 15, 14, 0.699);
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.54);
+
+    padding: 12px;
+    border-radius: 8px;
+    width: 225px;
+    min-height: 120px;
+    flex: 1;
+    color: #BB86FC;
+    flex-shrink: 0;
+    
+}
+
+.task{
+    padding: 16px;
+    font-size: 16px;
+    cursor: move;
+    background-color: rgba(16, 15, 14, 0.699);
+    border-radius: 8px;
+    box-shadow: 0px 5px 15px rgba(0, 0  , 0.54);
+    font-family: cochin;
+}
+
+.is-dragging{
+    opacity: 0.5;
+    scale: 1.05;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.54);
+    transition: all 0.3s ease;
+    
+}
+
+#my-h1{
+    text-align: center;
+    color: #BB86FC;
+    font-size: 3rem;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-shadow: 2px 2px 4px rgba(0, 0      , 0, 0.5);
+    background-color: rgba(16, 15, 14, 0.699);
+    border-radius: 8px;
+    box-shadow: 0px 5px 15px rgba(0, 0  , 0.54);
+    justify-content: center;
+    padding: 10px;
+    width: 50%;
+    margin: 20px auto;
+
+}   
+
+
+#input:-webkit-autofill {
+    background-color: rgba(27, 24, 24, 0.54) !important;
+    -webkit-text-fill-color: #BB86FC !important;
+    box-shadow: 0 0 0px 1000px rgba(27, 24, 24, 0.54) inset !important;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif !important;
+    transition: background-color 0.3s ease;
+}
+
+/* Autofill on hover/focus */
+#input:-webkit-autofill:hover,
+#input:-webkit-autofill:focus {
+    background-color: rgba(16, 13, 13, 0.699) !important;
+    -webkit-text-fill-color: #BB86FC !important;
+    box-shadow: 0 0 0px 1000px rgba(16, 13, 13, 0.699) inset !important;
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<link rel="stylesheet" href="style.css">
+
+<body>
+<div id="board" >
+        <h1 id="my-h1"> Exercise To-Do List</h1>
+
+    <form id="my-form">
+        <input type="text" id="input" placeholder="Enter your task here"><br><br>
+        <button id="submit" type="submit">Add task</button>
+    </form>
+    <div id = "lane">
+        <div id="todo" class="column">
+            <h2 class="heading">To-Do</h2>
+            <ul class="todo-list">
+            <li class="task" draggable="true">push-ups.</li>
+            <li class="task" draggable="true">abs</li>
+            <li class="task" draggable="true">squats</li>
+            </ul>
+        </div>
+        <div class="column">
+            <h2 class="heading">In-Progress</h2>
+            <ul>
+            <li class="task" draggable="true">crunches</li>
+            </ul>
+        </div>
+        <div class="column">
+            <h2 class="heading">Done!</h2>
+            <ul>
+            <li class="task" draggable="true">stretches</li>
+            </ul>
+        </div>
+    </div>
+</div>
+</body>
+<script src="index.js"></script>
+<script src="drag.js"></script>
+</html>
